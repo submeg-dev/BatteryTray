@@ -1,6 +1,6 @@
 # BatteryTray v1.0.0
 
-**Ultra-lightweight native battery monitor for Windows 10 & 11** — built in pure Win32 & Direct2D (`~100 KB` idle private RAM, zero Electron, zero background bloat).  
+**Ultra-lightweight native battery monitor for Windows 10 & 11** — built in pure Win32 & Direct2D (`~100 KB` idle private RAM, zero Electron, zero background bloat).
 **100% offline & portable in a single `.exe`** (`< 500 KB`), with zero installation, zero network access, and zero telemetry.
 
 <p align="center">
@@ -19,7 +19,6 @@
 
 <p align="center">
   <img src="docs/media/01_flyout.png" alt="Floating battery widget" height="230" />
-  &nbsp;&nbsp;
   <img src="docs/media/02_settings.png" alt="Settings window" height="380" />
 </p>
 
@@ -39,7 +38,7 @@ BatteryTray works out of the box with standard Windows battery reporting and pop
 
 ## 🚀 Quick Start
 
-1. **Download** the latest portable `.zip` release (or `BatteryTray.exe`).
+1. [**Download** the latest portable `.zip` release](https://github.com/submeg-dev/BatteryTray/releases/latest).
 2. **Unzip** `BatteryTray.exe` into any folder you like (no installer or admin rights needed).
 3. **Run** `BatteryTray.exe` — your battery icon(s) will appear in the Windows system tray next to the clock.
 4. **Left-click** the tray icon to open/close the floating battery widget, or **right-click** to open **Settings...**, pin the widget to your desktop, or enable **Start with Windows**.
@@ -77,6 +76,7 @@ BatteryTray detects your Windows UI language automatically (`auto`), or lets you
   %APPDATA%\BatteryTray\config.ini
   ```
 - *(Only if you turn on **"Start with Windows"**, a standard per-user startup entry is added under `HKCU\Software\Microsoft\Windows\CurrentVersion\Run\BatteryTrayMonitor`, and removed cleanly if toggled off.)*
+- **Offline Socket Usage (`WS2_32.dll`):** `BatteryTray.exe` imports `WS2_32.dll` solely for local Bluetooth RFCOMM sockets (`AF_BTH` / `BTHPROTO_RFCOMM`) to read compatible wireless earbuds, with no TCP/IP sockets and no internet access.
 - **Uninstalling:** Turn off *"Start with Windows"* (if enabled), close BatteryTray from the tray menu, and delete `BatteryTray.exe` (and `%APPDATA%\BatteryTray\` if you wish to clear your saved preferences).
 
 ---
