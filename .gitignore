@@ -1,0 +1,11 @@
+*.exe
+*.obj
+*.pdb
+*.zip
+*.ini
+*.csv
+tests/stress_summary.txt
+tests/stress_report.csv
+native/obj/
+dist/
+.vscode/
